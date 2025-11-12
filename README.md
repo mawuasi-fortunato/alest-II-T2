@@ -1,7 +1,7 @@
 # Algoritmo e Estrutura de Dados II
 
 ## Tarefa
-Dado um arquivo texto que contém um labirinto de dois ponto A e B, calcule o menor caminho possível, partindo do ponto A, para chegar ao ponto B
+Dado um arquivo de texto que contém um labirinto e dois pontos A e B, calcule o menor caminho possível, partindo do ponto A, para chegar ao ponto B
 
 ## Exemplo de labirinto
 ```
